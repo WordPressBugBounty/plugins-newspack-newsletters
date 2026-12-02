@@ -3,7 +3,7 @@
         'name' => 'automattic/newspack-newsletters',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '54ad6249450032f23fbd17dbb24690db0b6d0e4a',
+        'reference' => 'a1f0baf3b9fafe0f423ab491f0a7b29b53c09f8d',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'automattic/newspack-newsletters' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '54ad6249450032f23fbd17dbb24690db0b6d0e4a',
+            'reference' => 'a1f0baf3b9fafe0f423ab491f0a7b29b53c09f8d',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
