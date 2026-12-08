@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7
+class ComposerStaticInit93670ed96c75d52ef4ec6e8163895e65
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
@@ -152,6 +152,7 @@ class ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Block_Renderer' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/class-block-renderer.php',
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Blocks_Parser' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/class-blocks-parser.php',
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Content_Renderer' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/class-content-renderer.php',
+        'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Css_Selector_Normalizer' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/class-css-selector-normalizer.php',
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Layout\\Flex_Layout_Renderer' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/Layout/class-flex-layout-renderer.php',
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Postprocessors\\Border_Style_Postprocessor' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/Postprocessors/class-border-style-postprocessor.php',
         'Automattic\\WooCommerce\\EmailEditor\\Engine\\Renderer\\ContentRenderer\\Postprocessors\\Highlighting_Postprocessor' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Engine/Renderer/ContentRenderer/Postprocessors/class-highlighting-postprocessor.php',
@@ -200,6 +201,7 @@ class ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Post_Content' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-post-content.php',
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Post_Template' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-post-template.php',
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Quote' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-quote.php',
+        'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Separator' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-separator.php',
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Social_Link' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-social-link.php',
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Social_Links' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-social-links.php',
         'Automattic\\WooCommerce\\EmailEditor\\Integrations\\Core\\Renderer\\Blocks\\Table' => __DIR__ . '/..' . '/woocommerce/email-editor/src/Integrations/Core/Renderer/Blocks/class-table.php',
@@ -363,9 +365,9 @@ class ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit57dc08d047180caa8bcf749cf2c2c0c7::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit93670ed96c75d52ef4ec6e8163895e65::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit93670ed96c75d52ef4ec6e8163895e65::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit93670ed96c75d52ef4ec6e8163895e65::$classMap;
 
         }, null, ClassLoader::class);
     }
